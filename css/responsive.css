@@ -1,0 +1,15 @@
+@media (max-width:768px){
+    .tableone{
+  .tableone th:nth-child(2),  /* hide COIN PAIR */
+  .tableone th:nth-child(5),  /* hide TRADE */
+  .tableone td:nth-child(2),
+  .tableone td:nth-child(5) {
+    display: none;
+  }
+  .tableone td:nth-child(3) {  /* Last Price */
+    display: flex;
+    flex-direction: column;
+  }
+}
+
+}
